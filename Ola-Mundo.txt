@@ -1,2 +1,3 @@
 Meu primeiro arquivo criado no terminal!
 Agora estou aprendendo git
+"Editei direto no GitHub"
